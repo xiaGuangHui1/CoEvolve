@@ -75,3 +75,7 @@ record 省略正文时从标准输入接收，可接入本地回答结束钩子�
 ## 许可
 
 [GNU Affero General Public License v3.0](LICENSE)
+
+## 接入 SuperOPCHub
+
+在 nightly.py 之前运行 `python3 superopchub.py`，通过 curl 获取公开汇总，提取报告日期和计数，写入本地 notes。同一份数据只导入一次。导入本身不调用模型。相邻日期的 30 天窗口重叠，不能直接相加。四个互动案例可在[搜索实验室](https://superopchub.com/evolution.html)独立回放。
